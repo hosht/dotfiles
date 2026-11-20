@@ -1384,6 +1384,35 @@ url = "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_d
 checksum = "sha256:3e764ff28c7b89f4da679deac80483249fbbae3a1d512c103d54609eec09086a"
 url = "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_amd64.zip"
 
+[[tools."aqua:wfxr/csview"]]
+version = "1.3.4"
+backend = "aqua:wfxr/csview"
+
+[tools."aqua:wfxr/csview"."platforms.linux-arm64"]
+url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375052"
+
+[tools."aqua:wfxr/csview"."platforms.linux-arm64-musl"]
+url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375052"
+
+[tools."aqua:wfxr/csview"."platforms.linux-x64"]
+url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375060"
+
+[tools."aqua:wfxr/csview"."platforms.linux-x64-musl"]
+url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375063"
+
+[tools."aqua:wfxr/csview"."platforms.macos-arm64"]
+checksum = "blake3:e0b211e91b8d5462686377bb7c22970de0dc15a06dc8c1d1d2e6e5c991b5ca43"
+url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216374994"
+
+[tools."aqua:wfxr/csview"."platforms.windows-x64"]
+url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375067"
+
 [[tools."aqua:x-motemen/ghq"]]
 version = "1.11.2"
 backend = "aqua:x-motemen/ghq"
@@ -1507,38 +1536,6 @@ checksum = "sha256:d22e7710ccfd45ba7dccf582240e0a0089ed0a47092b7d3037acb3829ba20
 url = "https://github.com/aquaproj/aqua/releases/download/v2.65.2/aqua_windows_amd64.zip"
 url_api = "https://api.github.com/repos/aquaproj/aqua/releases/assets/665751231"
 provenance = "github-attestations"
-
-[[tools."github:wfxr/csview"]]
-version = "1.3.4"
-backend = "github:wfxr/csview"
-
-[tools."github:wfxr/csview"."platforms.linux-arm64"]
-url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375052"
-
-[tools."github:wfxr/csview"."platforms.linux-arm64-musl"]
-url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375038"
-
-[tools."github:wfxr/csview"."platforms.linux-x64"]
-url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375060"
-
-[tools."github:wfxr/csview"."platforms.linux-x64-musl"]
-url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375063"
-
-[tools."github:wfxr/csview"."platforms.macos-arm64"]
-url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216374994"
-
-[tools."github:wfxr/csview"."platforms.macos-x64"]
-url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-musl_1.3.4_amd64.deb"
-url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375064"
-
-[tools."github:wfxr/csview"."platforms.windows-x64"]
-url = "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/wfxr/csview/releases/assets/216375067"
 
 [[tools.go]]
 version = "1.27.3"
