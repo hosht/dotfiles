@@ -1279,6 +1279,45 @@ checksum = "sha256:7764f861805376af2812dd78c84fadc16b714cf3f346baed9b597bfda8484
 url = "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/650074470"
 
+[[tools."aqua:sxyazi/yazi"]]
+version = "26.9.1"
+backend = "aqua:sxyazi/yazi"
+
+[tools."aqua:sxyazi/yazi"."platforms.linux-arm64"]
+checksum = "sha256:02807f08d6b589b65b7516a4e259d83f5995d7a23bb12b3a155141385b370b3a"
+url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-unknown-linux-gnu.zip"
+url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261402"
+
+[tools."aqua:sxyazi/yazi"."platforms.linux-arm64-musl"]
+checksum = "sha256:dd569daecaae914185f295634109295ccd25c1b42b02eb89a74f651970024f2e"
+url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-unknown-linux-musl.zip"
+url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261411"
+
+[tools."aqua:sxyazi/yazi"."platforms.linux-x64"]
+checksum = "sha256:a02fe91d3304294048c681f010f1100856872a4e98ecf6927328e888d40a6ad2"
+url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-gnu.zip"
+url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261400"
+
+[tools."aqua:sxyazi/yazi"."platforms.linux-x64-musl"]
+checksum = "sha256:9b9c39decccf8cb0ff53a7d637d38f8a79d93bbd0099f4ea9c619ef6bb392f5d"
+url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-musl.zip"
+url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261404"
+
+[tools."aqua:sxyazi/yazi"."platforms.macos-arm64"]
+checksum = "sha256:3921182a21cceb0a505e5dac578e1487d48104caa5f114e9f8adf40b5a7289a9"
+url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261410"
+
+[tools."aqua:sxyazi/yazi"."platforms.macos-x64"]
+checksum = "sha256:36e09036fcc446488d876d139a5e303f2443b82cfb6ac7dfcb43892d6fe6fa20"
+url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261413"
+
+[tools."aqua:sxyazi/yazi"."platforms.windows-x64"]
+checksum = "sha256:7c033e5f2de6355fd03d865319053fc97db780275974ed17653c057f5d0f8d21"
+url = "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/sxyazi/yazi/releases/assets/539261401"
+
 [[tools."aqua:tealdeer-rs/tealdeer"]]
 version = "1.9.0"
 backend = "aqua:tealdeer-rs/tealdeer"
@@ -1451,45 +1490,6 @@ url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/598741428"
 checksum = "sha256:7ab0e759ac9f117f0b5eeea0985c58e693ecb8d2e29b7bcfbce657caac31bce8"
 url = "https://github.com/x-motemen/ghq/releases/download/v1.11.2/ghq_windows_amd64.zip"
 url_api = "https://api.github.com/repos/x-motemen/ghq/releases/assets/598741479"
-
-[[tools."github:Canop/broot"]]
-version = "1.61.0"
-backend = "github:Canop/broot"
-
-[tools."github:Canop/broot"."platforms.linux-arm64"]
-checksum = "sha256:6cafe8e993fb8e5684eb25549703a4fb9dec61ac6a8f1947cbed6566cb4e58e5"
-url = "https://github.com/Canop/broot/releases/download/v1.61.0/broot_1.61.0.zip"
-url_api = "https://api.github.com/repos/Canop/broot/releases/assets/607821944"
-
-[tools."github:Canop/broot"."platforms.linux-arm64-musl"]
-checksum = "sha256:6cafe8e993fb8e5684eb25549703a4fb9dec61ac6a8f1947cbed6566cb4e58e5"
-url = "https://github.com/Canop/broot/releases/download/v1.61.0/broot_1.61.0.zip"
-url_api = "https://api.github.com/repos/Canop/broot/releases/assets/607821944"
-
-[tools."github:Canop/broot"."platforms.linux-x64"]
-checksum = "sha256:6cafe8e993fb8e5684eb25549703a4fb9dec61ac6a8f1947cbed6566cb4e58e5"
-url = "https://github.com/Canop/broot/releases/download/v1.61.0/broot_1.61.0.zip"
-url_api = "https://api.github.com/repos/Canop/broot/releases/assets/607821944"
-
-[tools."github:Canop/broot"."platforms.linux-x64-musl"]
-checksum = "sha256:6cafe8e993fb8e5684eb25549703a4fb9dec61ac6a8f1947cbed6566cb4e58e5"
-url = "https://github.com/Canop/broot/releases/download/v1.61.0/broot_1.61.0.zip"
-url_api = "https://api.github.com/repos/Canop/broot/releases/assets/607821944"
-
-[tools."github:Canop/broot"."platforms.macos-arm64"]
-checksum = "sha256:6cafe8e993fb8e5684eb25549703a4fb9dec61ac6a8f1947cbed6566cb4e58e5"
-url = "https://github.com/Canop/broot/releases/download/v1.61.0/broot_1.61.0.zip"
-url_api = "https://api.github.com/repos/Canop/broot/releases/assets/607821944"
-
-[tools."github:Canop/broot"."platforms.macos-x64"]
-checksum = "sha256:6cafe8e993fb8e5684eb25549703a4fb9dec61ac6a8f1947cbed6566cb4e58e5"
-url = "https://github.com/Canop/broot/releases/download/v1.61.0/broot_1.61.0.zip"
-url_api = "https://api.github.com/repos/Canop/broot/releases/assets/607821944"
-
-[tools."github:Canop/broot"."platforms.windows-x64"]
-checksum = "sha256:6cafe8e993fb8e5684eb25549703a4fb9dec61ac6a8f1947cbed6566cb4e58e5"
-url = "https://github.com/Canop/broot/releases/download/v1.61.0/broot_1.61.0.zip"
-url_api = "https://api.github.com/repos/Canop/broot/releases/assets/607821944"
 
 [[tools."github:aquaproj/aqua"]]
 version = "2.65.2"
