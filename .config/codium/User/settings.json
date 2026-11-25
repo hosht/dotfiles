@@ -99,5 +99,6 @@
   },
   "workbench.colorTheme": "GitHub Dark Default",
   "workbench.secondarySideBar.defaultVisibility": "visible",
-  "workbench.startupEditor": "newUntitledFile"
+  "workbench.startupEditor": "newUntitledFile",
+  "yaml.disableSchemaDetection": []
 }
