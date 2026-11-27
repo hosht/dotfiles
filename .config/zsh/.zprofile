@@ -130,4 +130,10 @@ export PATH="$PATH:$CARGO_HOME/bin"
 
 # pnpm
 export PNPM_HOME="$XDG_DATA_HOME/pnpm"
-export PATH="$PNPM_HOME:$PATH"
+path=(
+    ${PNPM_HOME}/bin(N-/)
+    ${path}
+)
+
+# DSH
+export DSH_HOME="$XDG_CONFIG_HOME/dsh"
