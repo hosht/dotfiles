@@ -14,8 +14,6 @@ use_git_credentials = true
 [settings.dotfiles]
 root = "~/works/src/github.com/hosht/dotfiles"
 
-# Template variables (formerly .dotter/local.toml).
-# Override per machine in ~/.config/mise/config.local.toml.
 [vars]
 colima_cpu = 4
 colima_memory = 8
@@ -24,13 +22,15 @@ colima_rosetta = true
 colima_mount_type = "virtiofs"
 ghostty_font_size = 16
 
-# https://wiki.archlinux.org/title/XDG_Base_Directory
 [bootstrap.directories."~/.config"]
 [bootstrap.directories."~/.cache"]
 [bootstrap.directories."~/.local/share"]
 [bootstrap.directories."~/.local/state"]
+[bootstrap.directories."~/.local/state/zsh"]
+mode = "0700"
+[bootstrap.directories."~/.cache/zsh"]
+[bootstrap.directories."~/.local/state/less"]
 
-# Sources are resolved under settings.dotfiles.root
 [dotfiles]
 "~/.config" = { mode = "symlink-each", manifest = "git", exclude = [
   "colima/_templates/default.yaml",
