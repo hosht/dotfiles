@@ -39,16 +39,16 @@ source "$XDG_CONFIG_HOME/zsh/rc/keybind.zsh"
 source "$XDG_CONFIG_HOME/zsh/rc/function.zsh"
 
 # -------------------------------------
-# Completions
-# -------------------------------------
-
-source "$XDG_CONFIG_HOME/zsh/rc/completion.zsh"
-
-# -------------------------------------
 # zplugin
 # -------------------------------------
 
 source "$XDG_CONFIG_HOME/zsh/rc/plugin.zsh"
+
+# -------------------------------------
+# Completions
+# -------------------------------------
+
+source "$XDG_CONFIG_HOME/zsh/rc/completion.zsh"
 
 # -------------------------------------
 # .zshrc.local

@@ -16,10 +16,17 @@ typeset -A ZINIT
 ZINIT[MAN_DIR]="$ZPFX/share/man"
 source "$XDG_DATA_HOME/zinit/bin/zinit.zsh"
 autoload -Uz _zinit
-(( ${+_comps} )) && _comps[zinit]=_zinit
+
+zinit light zsh-users/zsh-completions
+
+autoload -Uz compinit bashcompinit
+compinit -d "$XDG_CACHE_HOME"/zsh/zcompdump-"$ZSH_VERSION"
+bashcompinit
+_comps[zinit]=_zinit
 
 zinit light atuinsh/atuin
 zinit light azu/ni.zsh
 zinit light zdharma-continuum/fast-syntax-highlighting
 zinit light zsh-users/zsh-autosuggestions
-zinit light zsh-users/zsh-completions
+
+zinit cdreplay -q
