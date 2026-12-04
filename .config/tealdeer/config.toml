@@ -4,7 +4,7 @@ download_languages = ["en"]
 tls_backend = "rustls-with-native-roots"
 
 [directories]
-cache_dir = "~/.config/tealdeer/.tealdeer-cache/"
+cache_dir = "~/.cache/tealdeer/"
 
 [search]
 languages = ["en"]
