@@ -2,7 +2,8 @@
 
 ## Requirements
 
-- macOS Catalina (10.15) (or higher)
+- Apple Silicon Mac
+- An administrator account (Homebrew installation and `/etc/zshenv` need sudo)
 - `xcode-select --install`
 
 ## Initial setup
@@ -11,7 +12,22 @@
 
 `git clone https://github.com/hosht/dotfiles $HOME/works/src/github.com/hosht/dotfiles`
 
-## mise
+### zsh
+
+zsh reads its config from `~/.config/zsh`. Tell it with `/etc/zshenv`:
+
+```
+echo 'export ZDOTDIR=$HOME/.config/zsh' | sudo tee /etc/zshenv
+```
+
+### homebrew
+
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+brew bundle --global
+```
+
+### mise
 
 ```
 /bin/bash -c "$HOME/works/src/github.com/hosht/dotfiles/scripts/mise-installer.sh"
@@ -25,8 +41,13 @@ declared in `[dotfiles]` of `.config/mise/config.toml`, and installs tools.
 
 - Preview: `mise bootstrap --dry-run` / `mise dot diff`
 - Dotfiles only: `mise dot apply` (add `--force` to replace existing real files)
-- Machine-specific template variables (`[vars]`) can be overridden in
-  `~/.config/mise/config.local.toml`, e.g.
+- Upgrade tools: `mise outdated --bump`, then `mise upgrade --bump`
+
+## Machine-local files
+
+Not tracked in this repository.
+
+- `~/.config/mise/config.local.toml`: override `[vars]`, e.g.
 
   ```toml
   [vars]
@@ -34,19 +55,15 @@ declared in `[dotfiles]` of `.config/mise/config.toml`, and installs tools.
   ghostty_font_size = 14
   ```
 
-### homebrew
-
-```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-brew bundle --global
-```
+- `~/.config/git/conf.d/work`: `includeIf` entries that apply `config_work` to work repositories
+- `~/.config/zsh/.zshrc.local`: sourced at the end of `.zshrc`
 
 ## TODO
 
 - [ ] Safari Preferences
 - [ ] Key config: Caps Lock -> Left Ctrl
 - [ ] Hide battery status in menu bar
-- [ ] System Preferences -> Software Update -> Enable Install app updates from App Store
+- [ ] System Settings -> Software Update -> Enable Install app updates from App Store
 - [ ] Do Not Disturb
 - [ ] Night Shift
 - [ ] Disable auto correct with Kotoeri
