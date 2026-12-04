@@ -58,7 +58,6 @@ source "$XDG_CONFIG_HOME/zsh/rc/completion.zsh"
 # -------------------------------------
 # op
 # -------------------------------------
-[ -f "/opt/homebrew/bin/op" ] && source "$HOME/.config/op/plugins.sh"
 [ -S "$HOME/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock" ] && export SSH_AUTH_SOCK="$HOME/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
 
 # -------------------------------------
@@ -70,11 +69,6 @@ source "$XDG_CONFIG_HOME/zsh/rc/completion.zsh"
 # starship
 # -------------------------------------
 [ -f "$XDG_DATA_HOME/mise/shims/starship" ] && eval "$(starship init zsh)"
-
-# -------------------------------------
-# broot
-# -------------------------------------
-[ -f "$XDG_CONFIG_HOME/broot/launcher/bash/br" ] && source "$XDG_CONFIG_HOME/broot/launcher/bash/br"
 
 # -------------------------------------
 # ghr

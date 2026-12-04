@@ -57,11 +57,6 @@ manpath=(
 
 # LANG
 export LANG=en_US.UTF-8
-case ${UID} in
-0)
-    LANG=C
-    ;;
-esac
 
 # Locale
 export LC_CTYPE=en_US.UTF-8
@@ -81,8 +76,6 @@ export PATH="$HOME/.local/bin:$PATH"
 # mise
 export MISE_NODE_COREPACK=1
 export MISE_PIN=1
-export MISE_RUBY_DEFAULT_PACKAGES_FILE="$XDG_CONFIG_HOME/gem/default-gems"
-export MISE_NODE_DEFAULT_PACKAGES_FILE="$XDG_CONFIG_HOME/npm/default-npm-packages"
 
 # brew
 export HOMEBREW_VERIFY_ATTESTATIONS=1
