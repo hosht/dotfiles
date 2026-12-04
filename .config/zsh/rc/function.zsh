@@ -11,6 +11,11 @@ function gbr() {
     [[ -n "$branch" ]] && git switch "$branch"
 }
 
+function ghqfzf() {
+    local repo=$(ghq list | fzf)
+    [[ -n "$repo" ]] && cd "$(ghq root)/$repo"
+}
+
 function y() {
     local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
     command yazi "$@" --cwd-file="$tmp"

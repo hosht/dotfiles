@@ -1064,38 +1064,6 @@ checksum = "sha256:a227701b8551c35a9931d9f6da75503cf86d88e182d71fb849a70864c5d57
 url = "https://github.com/sharkdp/fd/releases/download/v10.5.0/fd-v10.5.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/530482901"
 
-[[tools."aqua:siketyan/ghr"]]
-version = "0.4.5"
-backend = "aqua:siketyan/ghr"
-
-[tools."aqua:siketyan/ghr"."platforms.linux-arm64"]
-url = "https://github.com/siketyan/ghr/releases/download/v0.4.5/ghr-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/siketyan/ghr/releases/assets/235741476"
-
-[tools."aqua:siketyan/ghr"."platforms.linux-arm64-musl"]
-url = "https://github.com/siketyan/ghr/releases/download/v0.4.5/ghr-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/siketyan/ghr/releases/assets/235741476"
-
-[tools."aqua:siketyan/ghr"."platforms.linux-x64"]
-url = "https://github.com/siketyan/ghr/releases/download/v0.4.5/ghr-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/siketyan/ghr/releases/assets/235741426"
-
-[tools."aqua:siketyan/ghr"."platforms.linux-x64-musl"]
-url = "https://github.com/siketyan/ghr/releases/download/v0.4.5/ghr-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/siketyan/ghr/releases/assets/235741426"
-
-[tools."aqua:siketyan/ghr"."platforms.macos-arm64"]
-url = "https://github.com/siketyan/ghr/releases/download/v0.4.5/ghr-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/siketyan/ghr/releases/assets/235741440"
-
-[tools."aqua:siketyan/ghr"."platforms.macos-x64"]
-url = "https://github.com/siketyan/ghr/releases/download/v0.4.5/ghr-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/siketyan/ghr/releases/assets/235741430"
-
-[tools."aqua:siketyan/ghr"."platforms.windows-x64"]
-url = "https://github.com/siketyan/ghr/releases/download/v0.4.5/ghr-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/siketyan/ghr/releases/assets/235741669"
-
 [[tools."aqua:starship/starship"]]
 version = "1.27.0"
 backend = "aqua:starship/starship"

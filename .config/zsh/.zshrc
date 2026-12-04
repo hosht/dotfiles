@@ -71,11 +71,6 @@ source "$XDG_CONFIG_HOME/zsh/rc/completion.zsh"
 [ -f "$XDG_DATA_HOME/mise/shims/starship" ] && eval "$(starship init zsh)"
 
 # -------------------------------------
-# ghr
-# -------------------------------------
-[ -f "$XDG_DATA_HOME/mise/shims/ghr" ] && eval "$(ghr shell bash)"
-
-# -------------------------------------
 # aqua
 # -------------------------------------
 [ -d "${AQUA_ROOT_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/aquaproj-aqua}/bin" ] && export PATH="${AQUA_ROOT_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/aquaproj-aqua}/bin:$PATH"
