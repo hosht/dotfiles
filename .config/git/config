@@ -20,7 +20,7 @@
   d  = diff
 [merge]
   tool = hx
-  confliststyle = zdiff3
+  conflictstyle = zdiff3
 [ghq]
   root = ~/works/src
 [init]
