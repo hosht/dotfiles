@@ -19,7 +19,7 @@
   p  = pull
   d  = diff
 [merge]
-  tool = hx
+  tool = nvimdiff
   conflictstyle = zdiff3
 [ghq]
   root = ~/works/src
