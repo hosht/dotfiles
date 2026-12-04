@@ -24,7 +24,6 @@ compinit -d "$XDG_CACHE_HOME"/zsh/zcompdump-"$ZSH_VERSION"
 bashcompinit
 _comps[zinit]=_zinit
 
-zinit light atuinsh/atuin
 zinit light azu/ni.zsh
 zinit light zdharma-continuum/fast-syntax-highlighting
 zinit light zsh-users/zsh-autosuggestions
