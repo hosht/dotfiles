@@ -3,7 +3,7 @@
 # -------------------------------------
 
 # Terraform
-[ -f $XDG_DATA_HOME/mise/installs/terraform/latest/bin/terraform ] && complete -o nospace -C $XDG_DATA_HOME/mise/installs/terraform/latest/bin/terraform terraform
+[ -f $XDG_DATA_HOME/mise/shims/terraform ] && complete -o nospace -C $XDG_DATA_HOME/mise/shims/terraform terraform
 
 # zoxide
 [ -f $XDG_DATA_HOME/mise/shims/zoxide ] && eval "$(zoxide init zsh)"
