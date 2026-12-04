@@ -6,6 +6,8 @@
 # -------------------------------------
 [ -f "$HOME/.local/bin/mise" ] && eval "$(mise activate zsh)"
 
+export GPG_TTY=$(tty)
+
 # -------------------------------------
 # Base Configurations
 # -------------------------------------
