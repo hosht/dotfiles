@@ -11,6 +11,37 @@ package_manager = "pnpm"
 [settings.github]
 use_git_credentials = true
 
+[settings.dotfiles]
+root = "~/works/src/github.com/hosht/dotfiles"
+
+# Template variables (formerly .dotter/local.toml).
+# Override per machine in ~/.config/mise/config.local.toml.
+[vars]
+colima_cpu = 4
+colima_memory = 8
+colima_vm_type = "vz"
+colima_rosetta = true
+colima_mount_type = "virtiofs"
+ghostty_font_size = 16
+
+# https://wiki.archlinux.org/title/XDG_Base_Directory
+[bootstrap.directories."~/.config"]
+[bootstrap.directories."~/.cache"]
+[bootstrap.directories."~/.local/share"]
+[bootstrap.directories."~/.local/state"]
+
+# Sources are resolved under settings.dotfiles.root
+[dotfiles]
+"~/.config" = { mode = "symlink-each", manifest = "git", exclude = [
+  "colima/_templates/default.yaml",
+  "ghostty/config",
+] }
+"~/.config/colima/_templates/default.yaml" = { mode = "template" }
+"~/.config/ghostty/config" = { mode = "template" }
+"~/.ssh" = { permissions = "0700" }
+"~/.ssh/config" = { mode = "copy", permissions = "0644" }
+"~/.ssh/conf.d/.gitkeep" = { mode = "copy" }
+
 [tools]
 go = "1.27.3"
 node = "24.22.1"
@@ -46,7 +77,6 @@ rust = "1.99.1"
 "aqua:sharkdp/fd" = "10.5.0"
 "aqua:siketyan/ghr" = "0.4.5"
 "aqua:starship/starship" = "1.27.0"
-"aqua:SuperCuber/dotter" = "0.13.5"
 "aqua:sxyazi/yazi" = "26.9.1"
 "aqua:tealdeer-rs/tealdeer" = "1.9.0"
 "aqua:tmux/tmux-builds" = "3.7c"

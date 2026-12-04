@@ -1,7 +1,7 @@
 config-file = ?"~/.config/omarchy/current/theme/ghostty.conf"
 
 font-family = SUDEV Gothic 35NF
-font-size = {{font-size}}
+font-size = {{ vars.ghostty_font_size }}
 font-feature = -dlig
 window-theme = ghostty
 window-padding-x = 14

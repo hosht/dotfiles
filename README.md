@@ -15,17 +15,24 @@
 
 ```
 /bin/bash -c "$HOME/works/src/github.com/hosht/dotfiles/scripts/mise-installer.sh"
-cd $HOME/works/src/github.com/hosht/dotfiles/.config/mise
-$HOME/.local/bin/mise trust
-$HOME/.local/bin/mise install
-````
-
-## dotter
-
+cd $HOME/works/src/github.com/hosht/dotfiles
+$HOME/.local/bin/mise trust .config/mise/config.toml
+$HOME/.local/bin/mise bootstrap
 ```
-cd $HOME/works/src/github.com/hosht/dotfiles/.config/mise
-dotter deploy --force
-```
+
+`mise bootstrap` creates the XDG base directories, deploys the dotfiles
+declared in `[dotfiles]` of `.config/mise/config.toml`, and installs tools.
+
+- Preview: `mise bootstrap --dry-run` / `mise dot diff`
+- Dotfiles only: `mise dot apply` (add `--force` to replace existing real files)
+- Machine-specific template variables (`[vars]`) can be overridden in
+  `~/.config/mise/config.local.toml`, e.g.
+
+  ```toml
+  [vars]
+  colima_cpu = 8
+  ghostty_font_size = 14
+  ```
 
 ### homebrew
 
