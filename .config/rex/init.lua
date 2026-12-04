@@ -130,3 +130,5 @@ rex.bind("cmd+p", "client.palette.toggle")
 
 -- Load private, machine-local settings from ~/.config/rex/local.lua if present (not tracked in dotfiles).
 pcall(require, "local")
+
+require("plannotator.annotate").setup({})
