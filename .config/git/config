@@ -38,7 +38,7 @@
 [commit]
   gpgsign = true
 [credential]
-  helper = /usr/local/share/gcm-core/git-credential-manager
+  helper = "!~/.local/share/mise/shims/git-credential-manager"
 [remote "origin"]
   prune = true
 [pull]
