@@ -29,3 +29,18 @@ function gP() {
   ghtkn get -m 10m "$app" >/dev/null 2>&1 || ghtkn auth -p "$app" || return
   MISE_NO_ENV=1 GHTKN_GIT_APP="$app" git push "$@"
 }
+
+# ~/.zshrc
+ghtknfzf() {
+  local dir="${XDG_CONFIG_HOME:-$HOME/.config}/ghtkn"
+  local cfg="${GHTKN_CONFIG:-$([[ -r "$dir/ghtkn.yml" ]] && echo "$dir/ghtkn.yml" || echo "$dir/ghtkn.yaml")}"
+
+  local selected
+  selected=$(yq -r '.apps[].name' "$cfg" | fzf -m --height=40% --reverse --prompt="ghtkn auth> ") || return 0
+  [[ -n "$selected" ]] || return 0
+
+  local app
+  for app in ${(f)selected}; do
+    ghtkn auth -p "$app" || return
+  done
+}
