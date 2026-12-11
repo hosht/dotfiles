@@ -1107,6 +1107,52 @@ checksum = "sha256:7764f861805376af2812dd78c84fadc16b714cf3f346baed9b597bfda8484
 url = "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/starship/starship/releases/assets/650074470"
 
+[[tools."aqua:suzuki-shunsuke/ghtkn"]]
+version = "0.4.3"
+backend = "aqua:suzuki-shunsuke/ghtkn"
+
+[tools."aqua:suzuki-shunsuke/ghtkn"."platforms.linux-arm64"]
+checksum = "sha256:8d7f539a0a924d7ea9873d180f8f13692252e762eb905959ad1c7b856290a1bb"
+url = "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/suzuki-shunsuke/ghtkn/releases/assets/678521191"
+provenance = "github-attestations"
+
+[tools."aqua:suzuki-shunsuke/ghtkn"."platforms.linux-arm64-musl"]
+checksum = "sha256:8d7f539a0a924d7ea9873d180f8f13692252e762eb905959ad1c7b856290a1bb"
+url = "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/suzuki-shunsuke/ghtkn/releases/assets/678521191"
+provenance = "github-attestations"
+
+[tools."aqua:suzuki-shunsuke/ghtkn"."platforms.linux-x64"]
+checksum = "sha256:e451a18622995f9cca89a149d1d1d54e886c8656e9592adc512a60a522b18709"
+url = "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/suzuki-shunsuke/ghtkn/releases/assets/678521178"
+provenance = "github-attestations"
+
+[tools."aqua:suzuki-shunsuke/ghtkn"."platforms.linux-x64-musl"]
+checksum = "sha256:e451a18622995f9cca89a149d1d1d54e886c8656e9592adc512a60a522b18709"
+url = "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/suzuki-shunsuke/ghtkn/releases/assets/678521178"
+provenance = "github-attestations"
+
+[tools."aqua:suzuki-shunsuke/ghtkn"."platforms.macos-arm64"]
+checksum = "sha256:9ed2f1e9b191d4e5161841d8b7d173a96d217ac5ae79be100ec5dcd4ddeb5197"
+url = "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/suzuki-shunsuke/ghtkn/releases/assets/678521153"
+provenance = "github-attestations"
+
+[tools."aqua:suzuki-shunsuke/ghtkn"."platforms.macos-x64"]
+checksum = "sha256:7f1504e7c6b8a12b944224178a67568ee165daae690064797d3cec7c6740b86b"
+url = "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/suzuki-shunsuke/ghtkn/releases/assets/678521150"
+provenance = "github-attestations"
+
+[tools."aqua:suzuki-shunsuke/ghtkn"."platforms.windows-x64"]
+checksum = "sha256:66ec61d78df6daebaedaccea03ec4a0dae82389179b150f9d79b561a92d79420"
+url = "https://github.com/suzuki-shunsuke/ghtkn/releases/download/v0.4.3/ghtkn_windows_amd64.zip"
+url_api = "https://api.github.com/repos/suzuki-shunsuke/ghtkn/releases/assets/678521211"
+provenance = "github-attestations"
+
 [[tools."aqua:sxyazi/yazi"]]
 version = "26.9.1"
 backend = "aqua:sxyazi/yazi"
