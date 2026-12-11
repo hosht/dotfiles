@@ -1450,45 +1450,6 @@ url = "https://github.com/aquaproj/aqua/releases/download/v2.65.2/aqua_windows_a
 url_api = "https://api.github.com/repos/aquaproj/aqua/releases/assets/665751231"
 provenance = "github-attestations"
 
-[[tools."github:git-ecosystem/git-credential-manager"]]
-version = "3.0.2"
-backend = "github:git-ecosystem/git-credential-manager"
-
-[tools."github:git-ecosystem/git-credential-manager"."platforms.linux-arm64"]
-checksum = "sha256:650360154f92bfdd4e836043453410385fb53c06630280aabcb8ece6143a1706"
-url = "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-linux-arm64-3.0.2.tar.gz"
-url_api = "https://api.github.com/repos/git-ecosystem/git-credential-manager/releases/assets/677977932"
-
-[tools."github:git-ecosystem/git-credential-manager"."platforms.linux-arm64-musl"]
-checksum = "sha256:650360154f92bfdd4e836043453410385fb53c06630280aabcb8ece6143a1706"
-url = "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-linux-arm64-3.0.2.tar.gz"
-url_api = "https://api.github.com/repos/git-ecosystem/git-credential-manager/releases/assets/677977932"
-
-[tools."github:git-ecosystem/git-credential-manager"."platforms.linux-x64"]
-checksum = "sha256:b8e59e22a830006ca4d93e34513effbb2d9fc0c45d9ccf40395eaab7c4c1b97e"
-url = "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-linux-x64-3.0.2.tar.gz"
-url_api = "https://api.github.com/repos/git-ecosystem/git-credential-manager/releases/assets/677977753"
-
-[tools."github:git-ecosystem/git-credential-manager"."platforms.linux-x64-musl"]
-checksum = "sha256:b8e59e22a830006ca4d93e34513effbb2d9fc0c45d9ccf40395eaab7c4c1b97e"
-url = "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-linux-x64-3.0.2.tar.gz"
-url_api = "https://api.github.com/repos/git-ecosystem/git-credential-manager/releases/assets/677977753"
-
-[tools."github:git-ecosystem/git-credential-manager"."platforms.macos-arm64"]
-checksum = "sha256:2031e8f81683ff0bd835a762e6cfd0831e9d28cdd5a55b10135c73e9498750cc"
-url = "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-osx-arm64-3.0.2.tar.gz"
-url_api = "https://api.github.com/repos/git-ecosystem/git-credential-manager/releases/assets/677977553"
-
-[tools."github:git-ecosystem/git-credential-manager"."platforms.macos-x64"]
-checksum = "sha256:a59672ed02fd5e785a4ff89a70890955a958015867995c1079023d3fbc6643b1"
-url = "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-osx-x64-3.0.2.tar.gz"
-url_api = "https://api.github.com/repos/git-ecosystem/git-credential-manager/releases/assets/677977298"
-
-[tools."github:git-ecosystem/git-credential-manager"."platforms.windows-x64"]
-checksum = "sha256:9d2bef6e42a37654ea7ef33172bbcf1b6a1df6191fcf6a57dfbf39e1cbc27a0f"
-url = "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-win-x64-3.0.2.zip"
-url_api = "https://api.github.com/repos/git-ecosystem/git-credential-manager/releases/assets/677976769"
-
 [[tools.go]]
 version = "1.27.3"
 backend = "core:go"

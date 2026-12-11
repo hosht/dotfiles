@@ -10,7 +10,7 @@ minimum_release_age = "72h"
 package_manager = "pnpm"
 
 [settings.github]
-use_git_credentials = true
+credential_command = "~/.local/share/mise/installs/aqua-suzuki-shunsuke-ghtkn/latest/ghtkn get -m 1h hosht/none"
 
 [settings.dotfiles]
 root = "~/works/src/github.com/hosht/dotfiles"
@@ -88,4 +88,3 @@ rust = "1.100.1"
 "aqua:x-motemen/ghq" = "1.11.2"
 "aqua:YS-L/csvlens" = "0.15.1"
 "github:aquaproj/aqua" = "2.65.2"
-"github:git-ecosystem/git-credential-manager" = "3.0.2"

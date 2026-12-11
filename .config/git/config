@@ -37,7 +37,9 @@
 [commit]
   gpgsign = true
 [credential]
-  helper = "!~/.local/share/mise/shims/git-credential-manager"
+  helper =
+  helper = "!ghtkn git-credential"
+  useHttpPath = true
 [remote "origin"]
   prune = true
 [pull]

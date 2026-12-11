@@ -23,3 +23,9 @@ function y() {
     [ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
     command rm -f -- "$tmp"
 }
+
+function gP() {
+  local app="${GHTKN_WRITE_APP:?GHTKN_WRITE_APP is not set}"
+  ghtkn get -m 10m "$app" >/dev/null 2>&1 || ghtkn auth -p "$app" || return
+  MISE_NO_ENV=1 GHTKN_GIT_APP="$app" git push "$@"
+}
