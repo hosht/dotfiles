@@ -44,3 +44,9 @@ ghtknfzf() {
     ghtkn auth -p "$app" || return
   done
 }
+
+function brew() {
+  ghtkn exec --continue-on-error -m 10m \
+    -e HOMEBREW_GITHUB_API_TOKEN:hosht/none \
+    -- /opt/homebrew/bin/brew "$@"
+}
