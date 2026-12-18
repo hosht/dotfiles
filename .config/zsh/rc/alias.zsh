@@ -13,8 +13,6 @@ alias ssh='TERM=xterm ssh'
 
 alias cdu='cd "$(git rev-parse --show-toplevel)"'
 
-alias gp='git pull'
-
 alias gs='git status'
 
 alias gd='git difftool'

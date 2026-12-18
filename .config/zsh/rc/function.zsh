@@ -30,6 +30,12 @@ function gP() {
   MISE_NO_ENV=1 GHTKN_GIT_APP="$app" git push "$@"
 }
 
+function gp() {
+  local app="${GHTKN_READ_APP:?GHTKN_READ_APP is not set}"
+  ghtkn get -m 10m "$app" >/dev/null 2>&1 || ghtkn auth -p "$app" || return
+  MISE_NO_ENV=1 GHTKN_GIT_APP="$app" git pull "$@"
+}
+
 # ~/.zshrc
 ghtknfzf() {
   local dir="${XDG_CONFIG_HOME:-$HOME/.config}/ghtkn"
