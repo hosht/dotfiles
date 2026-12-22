@@ -106,25 +106,6 @@ rex.bind(P .. "shift+n", "session.next")
 -- Show/hide Rex (only while Rex is focused; set a global shortcut in Rex Settings for other apps)
 rex.bind("alt+space", "client.visibility.toggle")
 
--- Ask for confirmation, then close the window only; the app stays in the menu bar and sessions keep running.
-rex.action({
-	name = "confirm_close_window",
-	title = "Close Window (Confirm)",
-	run = function(ctx, args)
-		local answer = rex.ui.pick({
-			title = "Close the Rex window? (sessions keep running)",
-			items = {
-				{ id = "no", title = "Cancel" },
-				{ id = "yes", title = "Close window" },
-			},
-		})
-		if answer == "yes" then
-			rex.client.queue("client.window.close")
-		end
-	end,
-})
-rex.bind("cmd+q", "confirm_close_window")
-
 -- Open the command palette with cmd+p (default is shift+cmd+p).
 rex.bind("cmd+p", "client.palette.toggle")
 
