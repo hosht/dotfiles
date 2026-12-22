@@ -7,6 +7,7 @@ setopt complete_aliases
 
 # lsd
 alias ll="lsd -la"
+alias tree="lsd --tree --icon never --color never"
 
 # tmux + screen-256colorでsshしたときにvimやtopが使えない対策
 alias ssh='TERM=xterm ssh'
