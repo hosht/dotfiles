@@ -18,9 +18,10 @@ alias gs='git status'
 
 alias gd='git difftool'
 
-alias gaa='git add --all'
+# delta (元の diff は `command diff` か `\diff`)
+alias diff='delta'
 
-alias gprm='gh pr merge -m -d'
+alias gaa='git add --all'
 
 # gcloud cli
 alias gccurrent='gcloud config configurations list'

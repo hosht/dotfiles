@@ -1,4 +1,10 @@
 git:
+  # `|` で切り替え（先頭がデフォルト）
   diffRenderers:
-    - command: difft --color=always
+    - name: delta
+      command: delta --paging=never
+      type: stdinFilter
+      colorArg: always
+    - name: difftastic
+      command: difft --color=always
       type: extDiff

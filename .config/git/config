@@ -1,5 +1,11 @@
 [core]
   quotepath = false
+  pager = delta
+[interactive]
+  diffFilter = delta --color-only
+[delta]
+  navigate = true
+  line-numbers = true
 [user]
   name = Takanobu Hoshino
   email = hoshino@hey.com
@@ -30,10 +36,10 @@
 [difftool]
   prompt = false
 [difftool "difftastic"]
-  cmd = difft "$MERGED" "$LOCAL" "abcdef1" "100644" "$REMOTE" "abcdef2" "100644"
+  cmd = difft --color=always --syntax-highlight=on "$MERGED" "$LOCAL" "abcdef1" "100644" "$REMOTE" "abcdef2" "100644"
   prompt = false
 [pager]
-  difftool = true
+  difftool = less -R
 [commit]
   gpgsign = true
 [credential]
