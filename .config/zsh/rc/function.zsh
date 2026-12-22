@@ -36,6 +36,26 @@ function gp() {
   MISE_NO_ENV=1 GHTKN_GIT_APP="$app" git pull "$@"
 }
 
+function ghqup() {
+  local dir="${XDG_CONFIG_HOME:-$HOME/.config}/ghtkn"
+  local cfg="${GHTKN_CONFIG:-$([[ -r "$dir/ghtkn.yml" ]] && echo "$dir/ghtkn.yml" || echo "$dir/ghtkn.yaml")}"
+
+  local app apps=()
+  for app in ${(f)"$(yq -r '.apps[].name' "$cfg")"}; do
+    ghtkn exec -m 10m -e GHTKN_CHECK:"$app" -- true >/dev/null 2>&1 && apps+=("$app")
+  done
+  (( $#apps )) || { echo "ghqup: no authenticated ghtkn app" >&2; return 1; }
+
+  ghq list | MISE_NO_ENV=1 GIT_TERMINAL_PROMPT=0 xargs -P 8 -I{} zsh -c '
+    repo=$1; shift
+    for app; do
+      out=$(GHTKN_GIT_APP=$app ghq get -u "$repo" 2>&1) && { print -r -- "$out" | grep -E "^(.\[[0-9;]*m| )*update"; exit 0; }
+    done
+    print -r -- "$out" >&2
+    exit 1
+  ' _ {} "${apps[@]}"
+}
+
 # ~/.zshrc
 ghtknfzf() {
   local dir="${XDG_CONFIG_HOME:-$HOME/.config}/ghtkn"
